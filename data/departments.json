@@ -1,0 +1,919 @@
+{
+  "metadata": {
+    "name": "China Grade-3A Hospital Department (科室) Bilingual Taxonomy",
+    "version": "1.0.0",
+    "last_verified": "2026-12-02",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "interactive_tool": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/",
+    "printable_emergency_card_pdf": "https://sinomedguide.com/downloads/china-medical-emergency-card-bilingual.pdf",
+    "related_wait_times_doi": "https://doi.org/10.5281/zenodo.24748882",
+    "maintainer": "SinoMedGuide Editorial Team (editorial@sinomedguide.com)"
+  },
+  "count": 24,
+  "departments": [
+    {
+      "id": 1,
+      "slug": "imc-triage-mdt",
+      "category": "general-family",
+      "category_label": "Triage & Complex Cases",
+      "english_name": "IMC General Internal Medicine / Multi-Disciplinary Team (MDT)",
+      "chinese_hanzi": "国际医疗部全科 / 多学科联合门诊 (MDT)",
+      "pinyin": "Guójì Yīliáobù Quánkē / MDT",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Multiple unexplained symptoms",
+        "Don’t know which specialist to see",
+        "Complex multi-organ second opinion",
+        "Fast-track diagnostic workup"
+      ],
+      "when_to_book": "Your safest starting point if you have no confirmed diagnosis yet, multiple overlapping symptoms, or want one English-speaking coordinator to order MRI/CT/blood panels and route you to the right surgeon or sub-specialist.",
+      "booking_trap": "Do NOT book a Health Checkup Center (体检中心) for active symptoms—checkup centers only run fixed screening packages and cannot diagnose or prescribe treatment.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#imc-triage-mdt",
+      "related_guide_url": "https://sinomedguide.com/specialties/second-opinion-china/",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Ruijin Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/ruijin-shanghai/"
+        },
+        {
+          "name": "FAH-SYSU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/fah-sysu-guangzhou/"
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "url": "https://sinomedguide.com/hospitals/west-china-chengdu/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "medical-oncology",
+      "category": "cancer",
+      "category_label": "Cancer & Blood",
+      "english_name": "Medical Oncology",
+      "chinese_hanzi": "肿瘤内科",
+      "pinyin": "Zhǒngliú Nèikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Solid tumor staging & treatment plan",
+        "Chemotherapy / targeted therapy / immunotherapy",
+        "Metastatic cancer second opinion",
+        "Molecular pathology review"
+      ],
+      "when_to_book": "Book Medical Oncology when you have a biopsy-confirmed solid tumor (lung, breast, GI, liver, etc.) and need systemic therapy planning, targeted drug review, or a non-surgical oncology second opinion.",
+      "booking_trap": "In China’s dedicated cancer hospitals, surgical tumor removal is handled by organ-specific surgical departments (e.g., 胸外科 for lung, 胃肠外科 for colon), NOT 肿瘤内科.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#medical-oncology",
+      "related_guide_url": "https://sinomedguide.com/specialties/oncology-car-t-clinical-trials-china/",
+      "flagship_hospitals": [
+        {
+          "name": "CAMS Cancer Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/cams-cancer-beijing/"
+        },
+        {
+          "name": "FUSCC",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/fuscc-shanghai/"
+        },
+        {
+          "name": "SYSUCC",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/sysucc-guangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "hematology-cart",
+      "category": "cancer",
+      "category_label": "Cancer & Blood",
+      "english_name": "Hematology (Blood Cancers & CAR-T)",
+      "chinese_hanzi": "血液科",
+      "pinyin": "Xuèyèkē",
+      "alt_chinese": "血液内科",
+      "common_symptoms": [
+        "Leukemia / lymphoma / multiple myeloma",
+        "CAR-T cell therapy evaluation",
+        "Bone marrow transplant (HSCT)",
+        "Severe unexplained anemia or low platelets"
+      ],
+      "when_to_book": "Book Hematology for blood cancers, bone marrow disorders, abnormal CBC/coagulation panels, or commercial/clinical-trial CAR-T therapy evaluation.",
+      "booking_trap": "Do not book general Medical Oncology (肿瘤内科) for leukemia, myeloma, or CAR-T—blood cancers and cellular therapies sit inside Hematology (血液科).",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#hematology-cart",
+      "related_guide_url": "https://sinomedguide.com/specialties/oncology-car-t-clinical-trials-china/",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Ruijin Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/ruijin-shanghai/"
+        },
+        {
+          "name": "Wuhan Union Hospital",
+          "city": "Wuhan",
+          "url": "https://sinomedguide.com/hospitals/union-wuhan/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "radiation-oncology",
+      "category": "cancer",
+      "category_label": "Cancer & Blood",
+      "english_name": "Radiation Oncology & Proton/Heavy-Ion Therapy",
+      "chinese_hanzi": "放疗科",
+      "pinyin": "Fàngliáokē",
+      "alt_chinese": "放射治疗科",
+      "common_symptoms": [
+        "Proton or carbon-ion particle therapy",
+        "Stereotactic radiosurgery (SBRT / CyberKnife)",
+        "Nasopharyngeal or skull-base radiation",
+        "Post-surgery adjuvant radiotherapy"
+      ],
+      "when_to_book": "Book Radiation Oncology when your tumor board recommends radiotherapy, proton/heavy-ion therapy, or radiosurgery for inoperable or sensitive-location tumors.",
+      "booking_trap": "Proton and carbon-ion therapy is only offered at specialized centers (such as SPHIC in Shanghai) and requires pre-screening your DICOM scans and pathology before you fly.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#radiation-oncology",
+      "related_guide_url": "https://sinomedguide.com/specialties/oncology-car-t-clinical-trials-china/",
+      "flagship_hospitals": [
+        {
+          "name": "CAMS Cancer Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/cams-cancer-beijing/"
+        },
+        {
+          "name": "SPHIC (Proton & Heavy Ion)",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/sphic-shanghai/"
+        },
+        {
+          "name": "SYSUCC",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/sysucc-guangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "neurosurgery",
+      "category": "neuro-ortho",
+      "category_label": "Brain, Spine & Joints",
+      "english_name": "Neurosurgery",
+      "chinese_hanzi": "神经外科",
+      "pinyin": "Shénjīng Wàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Brain tumor (glioma, meningioma, pituitary)",
+        "Brain aneurysm or AVM",
+        "Trigeminal neuralgia / facial spasm",
+        "Severe spinal cord compression"
+      ],
+      "when_to_book": "Book Neurosurgery whenever imaging (MRI/CT) shows a structural brain or spinal-cord lesion that may require surgery, gamma knife, or endovascular coiling.",
+      "booking_trap": "Most common foreigner booking mistake: booking 神经内科 (Medical Neurology) for a brain tumor or aneurysm. If it involves surgery or an MRI mass, you need 神经外科 (Neurosurgery).",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#neurosurgery",
+      "related_guide_url": "https://sinomedguide.com/specialties/neurology-neurosurgery-brain-spine-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Beijing Tiantan Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/tiantan-beijing/"
+        },
+        {
+          "name": "Huashan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/huashan-shanghai/"
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "url": "https://sinomedguide.com/hospitals/west-china-chengdu/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "neurology",
+      "category": "neuro-ortho",
+      "category_label": "Brain, Spine & Joints",
+      "english_name": "Neurology (Medical)",
+      "chinese_hanzi": "神经内科",
+      "pinyin": "Shénjīng Nèikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Migraine / chronic headache",
+        "Seizures / epilepsy",
+        "Parkinson’s / tremor / memory loss",
+        "Numbness, neuropathy, stroke recovery, MS"
+      ],
+      "when_to_book": "Book Medical Neurology for non-surgical brain and nerve symptoms: headaches, epilepsy, movement disorders, peripheral neuropathy, dizziness of central origin, or stroke prevention.",
+      "booking_trap": "If your MRI already shows a brain tumor, aneurysm, or disc herniation needing surgical evaluation, book 神经外科 (Neurosurgery) or 脊柱外科 (Spine Surgery) instead.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#neurology",
+      "related_guide_url": "https://sinomedguide.com/specialties/neurology-neurosurgery-brain-spine-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Beijing Tiantan Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/tiantan-beijing/"
+        },
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Huashan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/huashan-shanghai/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "orthopedics-spine",
+      "category": "neuro-ortho",
+      "category_label": "Brain, Spine & Joints",
+      "english_name": "Orthopedics, Spine & Sports Medicine",
+      "chinese_hanzi": "骨科 / 脊柱外科 / 运动医学科",
+      "pinyin": "Gǔkē / Jǐzhù Wàikē / Yùndòng Yīxuékē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Herniated disc / sciatica / back pain",
+        "ACL tear / meniscus / shoulder rotator cuff",
+        "Hip or knee osteoarthritis & replacement",
+        "Fractures & complex joint reconstruction"
+      ],
+      "when_to_book": "Book 运动医学科 (Sports Medicine) for ligament/meniscus/rotator cuff tears, 脊柱外科 (Spine) for slipped discs or scoliosis, and 关节外科 (Joint Surgery) for hip/knee replacements.",
+      "booking_trap": "Top Chinese hospitals split 骨科 into sub-departments. Booking general Orthopedics when a dedicated 运动医学科 or 脊柱外科 exists can mean being told to re-book.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#orthopedics-spine",
+      "related_guide_url": "https://sinomedguide.com/specialties/orthopedics-neurosurgery-other-specialties-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Peking Univ. Third Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pku-third-beijing/"
+        },
+        {
+          "name": "Shanghai Ninth Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/shanghai-ninth-hospital/"
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "url": "https://sinomedguide.com/hospitals/west-china-chengdu/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "pain-rehab",
+      "category": "neuro-ortho",
+      "category_label": "Brain, Spine & Joints",
+      "english_name": "Pain Medicine & Rehabilitation",
+      "chinese_hanzi": "疼痛科 / 康复医学科",
+      "pinyin": "Téngtòngkē / Kāngfù Yīxuékē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Chronic nerve pain / post-shingles neuralgia",
+        "Non-surgical back or neck pain blocks",
+        "Post-stroke or post-surgery physical therapy",
+        "Sports injury recovery"
+      ],
+      "when_to_book": "Book 疼痛科 (Pain Medicine) for targeted nerve blocks or persistent neuropathic pain; book 康复医学科 (Rehabilitation) for physiotherapy and functional recovery after surgery or stroke.",
+      "booking_trap": "Chinese Pain Clinics (疼痛科) focus heavily on interventional procedures (nerve blocks, radiofrequency) rather than long-term opioid prescriptions, which are tightly controlled in China.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#pain-rehab",
+      "related_guide_url": "https://sinomedguide.com/specialties/orthopedics-neurosurgery-other-specialties-china/",
+      "flagship_hospitals": [
+        {
+          "name": "China-Japan Friendship Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/cjfh-beijing/"
+        },
+        {
+          "name": "Huashan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/huashan-shanghai/"
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "url": "https://sinomedguide.com/hospitals/west-china-chengdu/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "cardiology",
+      "category": "cardio-resp",
+      "category_label": "Heart, Lungs & Vessels",
+      "english_name": "Cardiology (Medical & Interventional)",
+      "chinese_hanzi": "心内科",
+      "pinyin": "Xīnnèikē",
+      "alt_chinese": "心血管内科",
+      "common_symptoms": [
+        "Chest tightness / angina / coronary CTA",
+        "Atrial fibrillation (AFib) / palpitations",
+        "Hypertension / high cholesterol / heart failure",
+        "Stent (PCI) or catheter ablation evaluation"
+      ],
+      "when_to_book": "Book Cardiology for heart rhythm issues, coronary artery disease evaluation (CTA/angiogram), stents, catheter ablation, hypertension, or heart failure management.",
+      "booking_trap": "For sudden severe crushing chest pain, sweating, or radiating arm/jaw pain, do NOT book an outpatient clinic—go immediately to Emergency (急诊科) or call 120.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#cardiology",
+      "related_guide_url": "https://sinomedguide.com/specialties/cardiology-heart-surgery-cta-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Fuwai Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/fuwai-beijing/"
+        },
+        {
+          "name": "Zhongshan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/zhongshan-shanghai/"
+        },
+        {
+          "name": "Guangdong Provincial People’s",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/gdph-concorde-guangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "cardiac-thoracic-surgery",
+      "category": "cardio-resp",
+      "category_label": "Heart, Lungs & Vessels",
+      "english_name": "Cardiac Surgery & Thoracic (Lung) Surgery",
+      "chinese_hanzi": "心外科 / 胸外科",
+      "pinyin": "Xīnwàikē / Xiōngwàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Heart valve repair / replacement / bypass (CABG)",
+        "Adult or pediatric congenital heart defects",
+        "Lung nodule (GGO) surgical evaluation",
+        "Esophageal or mediastinal tumors"
+      ],
+      "when_to_book": "Book 心外科 (Cardiac Surgery) for valve replacement, bypass, or aortic root surgery; book 胸外科 (Thoracic Surgery) for lung nodules, lung cancer surgery, or esophageal tumors.",
+      "booking_trap": "In China, lung nodules found on CT go to 胸外科 (Thoracic Surgery) if surgery is possible, or 呼吸内科 (Pulmonology) for surveillance—not Cardiology.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#cardiac-thoracic-surgery",
+      "related_guide_url": "https://sinomedguide.com/specialties/cardiology-heart-surgery-cta-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Fuwai Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/fuwai-beijing/"
+        },
+        {
+          "name": "Zhongshan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/zhongshan-shanghai/"
+        },
+        {
+          "name": "First Affiliated Hosp. of GMU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/gzhmu-first-guangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "respiratory",
+      "category": "cardio-resp",
+      "category_label": "Heart, Lungs & Vessels",
+      "english_name": "Respiratory & Pulmonary Medicine",
+      "chinese_hanzi": "呼吸与危重症医学科",
+      "pinyin": "Hūxī yǔ Wēizhòngzhèng Yīxuékē",
+      "alt_chinese": "呼吸内科",
+      "common_symptoms": [
+        "Persistent cough (>3 weeks) / shortness of breath",
+        "Asthma / COPD / pulmonary fibrosis",
+        "Small lung nodule surveillance (CT)",
+        "Sleep apnea / bronchoscopy"
+      ],
+      "when_to_book": "Book Respiratory Medicine for chronic cough, asthma, COPD, interstitial lung disease, pneumonia follow-up, or non-surgical monitoring of small lung nodules.",
+      "booking_trap": "If you have a high fever plus acute respiratory infection symptoms, many Chinese hospitals require you to screen at the Fever Clinic (发热门诊) before entering general 呼吸内科.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#respiratory",
+      "related_guide_url": "https://sinomedguide.com/specialties/fast-track-diagnostics-mri-second-opinion-china/",
+      "flagship_hospitals": [
+        {
+          "name": "China-Japan Friendship Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/cjfh-beijing/"
+        },
+        {
+          "name": "Zhongshan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/zhongshan-shanghai/"
+        },
+        {
+          "name": "First Affiliated Hosp. of GMU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/gzhmu-first-guangzhou/"
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "url": "https://sinomedguide.com/hospitals/west-china-chengdu/"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "vascular-surgery",
+      "category": "cardio-resp",
+      "category_label": "Heart, Lungs & Vessels",
+      "english_name": "Vascular Surgery",
+      "chinese_hanzi": "血管外科",
+      "pinyin": "Xuèguǎn Wàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Abdominal aortic aneurysm (AAA)",
+        "Deep vein thrombosis (DVT) / swollen leg",
+        "Carotid artery stenosis",
+        "Severe varicose veins or leg artery blockage (PAD)"
+      ],
+      "when_to_book": "Book Vascular Surgery for diseases of arteries and veins outside the heart and brain: aortic aneurysms, DVT clots, carotid narrowing, or painful varicose veins.",
+      "booking_trap": "Patients often book Cardiology (心内科) for leg clots or varicose veins—vascular conditions outside the heart belong to 血管外科.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#vascular-surgery",
+      "related_guide_url": "",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Zhongshan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/zhongshan-shanghai/"
+        },
+        {
+          "name": "FAH-SYSU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/fah-sysu-guangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "gastroenterology",
+      "category": "gi-renal",
+      "category_label": "Stomach, Liver & Kidney",
+      "english_name": "Gastroenterology (Endoscopy & GI Medicine)",
+      "chinese_hanzi": "消化内科",
+      "pinyin": "Xiāohuà Nèikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Sedated gastroscopy & colonoscopy (无痛胃肠镜)",
+        "Chronic reflux (GERD) / H. pylori / stomach pain",
+        "IBD (Crohn’s / ulcerative colitis)",
+        "Colon polyps & early GI cancer screening"
+      ],
+      "when_to_book": "Book Gastroenterology for painless sedated endoscopy, colon polyp removal (ESD/EMR), acid reflux, H. pylori eradication, IBS/IBD, or chronic abdominal discomfort.",
+      "booking_trap": "You cannot walk in and get a sedated colonoscopy the same morning—you must first see 消化内科 (or IMC) for pre-anesthesia blood/ECG clearance and bowel-prep instructions.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#gastroenterology",
+      "related_guide_url": "https://sinomedguide.com/specialties/gastroscopy-colonoscopy-capsule-endoscopy-china/",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Renji Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/renji-shanghai/"
+        },
+        {
+          "name": "FAH-SYSU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/fah-sysu-guangzhou/"
+        },
+        {
+          "name": "FAHZU",
+          "city": "Hangzhou",
+          "url": "https://sinomedguide.com/hospitals/fahzu-hangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "hepatobiliary-gi-surgery",
+      "category": "gi-renal",
+      "category_label": "Stomach, Liver & Kidney",
+      "english_name": "Hepatobiliary & General GI Surgery",
+      "chinese_hanzi": "肝胆外科 / 胃肠外科 / 普外科",
+      "pinyin": "Gāndǎn Wàikē / Wèicháng Wàikē / Pǔwàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Gallstones / gallbladder polyps",
+        "Liver tumor / pancreatic mass / hernia",
+        "Appendicitis / surgical bowel obstruction",
+        "Thyroid or breast lumps (in General Surgery)"
+      ],
+      "when_to_book": "Book 肝胆外科 for gallstones, liver, or pancreatic surgery; 胃肠外科 for stomach/colon surgery; and 普外科 (General Surgery) for hernias or thyroid/breast surgical consults.",
+      "booking_trap": "Chronic hepatitis B/C or fatty liver without a surgical mass goes to Hepatology / Infectious Diseases (肝病科 / 感染科), not Hepatobiliary Surgery (肝胆外科).",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#hepatobiliary-gi-surgery",
+      "related_guide_url": "",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Zhongshan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/zhongshan-shanghai/"
+        },
+        {
+          "name": "FAHZU",
+          "city": "Hangzhou",
+          "url": "https://sinomedguide.com/hospitals/fahzu-hangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "urology",
+      "category": "gi-renal",
+      "category_label": "Stomach, Liver & Kidney",
+      "english_name": "Urology (Surgical Urinary & Prostate)",
+      "chinese_hanzi": "泌尿外科",
+      "pinyin": "Mìniào Wàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Kidney stones / ureteral stones",
+        "Enlarged prostate (BPH) / elevated PSA / prostate cancer",
+        "Blood in urine (hematuria) / bladder mass",
+        "Recurrent urinary tract obstruction"
+      ],
+      "when_to_book": "Book Urology for kidney stones, prostate issues, elevated PSA, blood in the urine, bladder tumors, or male urinary/reproductive surgical conditions.",
+      "booking_trap": "Classic trap: kidney stones go to 泌尿外科 (Urology), while protein in urine, swelling, or high creatinine/CKD go to 肾内科 (Nephrology).",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#urology",
+      "related_guide_url": "",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Renji Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/renji-shanghai/"
+        },
+        {
+          "name": "Wuhan Tongji Hospital",
+          "city": "Wuhan",
+          "url": "https://sinomedguide.com/hospitals/tongji-wuhan/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "nephrology",
+      "category": "gi-renal",
+      "category_label": "Stomach, Liver & Kidney",
+      "english_name": "Nephrology (Medical Kidney)",
+      "chinese_hanzi": "肾内科",
+      "pinyin": "Shènnèikē",
+      "alt_chinese": "肾脏内科",
+      "common_symptoms": [
+        "Elevated creatinine / low eGFR / CKD",
+        "Protein or foam in urine (proteinuria)",
+        "Glomerulonephritis / IgA nephropathy",
+        "Kidney-related swelling or hypertension"
+      ],
+      "when_to_book": "Book Nephrology when blood/urine labs show impaired kidney function (high creatinine, low eGFR, proteinuria) or autoimmune kidney disease.",
+      "booking_trap": "If your main issue is a painful kidney stone or prostate enlargement, book 泌尿外科 (Urology) instead of 肾内科.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#nephrology",
+      "related_guide_url": "",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Ruijin Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/ruijin-shanghai/"
+        },
+        {
+          "name": "FAH-SYSU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/fah-sysu-guangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "ophthalmology",
+      "category": "head-skin",
+      "category_label": "Head, Eyes, Dental & Skin",
+      "english_name": "Ophthalmology (Eye Care)",
+      "chinese_hanzi": "眼科",
+      "pinyin": "Yǎnkē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Retinal detachment / macular degeneration",
+        "Cataracts / glaucoma / high eye pressure",
+        "Corneal disease / complex myopia / SMILE",
+        "Sudden floaters, flashes, or vision loss"
+      ],
+      "when_to_book": "Book Ophthalmology for any medical or surgical eye condition. Major eye hospitals divide 眼科 further into Retina (眼底病科), Cataract (白内障科), Glaucoma (青光眼科), and Cornea (角膜病科).",
+      "booking_trap": "Sudden curtain-like vision loss or a burst of new flashes/floaters is an eye emergency—go straight to Ophthalmic Emergency (眼科急诊), do not wait for a routine slot.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#ophthalmology",
+      "related_guide_url": "https://sinomedguide.com/specialties/ophthalmology-ent-serious-eye-care-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Beijing Tongren Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/tongren-beijing/"
+        },
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "FAH-SYSU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/fah-sysu-guangzhou/"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "ent",
+      "category": "head-skin",
+      "category_label": "Head, Eyes, Dental & Skin",
+      "english_name": "ENT / Otorhinolaryngology (Ear, Nose & Throat)",
+      "chinese_hanzi": "耳鼻咽喉头颈外科",
+      "pinyin": "Ěrbí Yānhóu Tóujǐng Wàikē",
+      "alt_chinese": "耳鼻喉科",
+      "common_symptoms": [
+        "Sudden hearing loss / tinnitus / ear infection",
+        "Chronic sinusitis / nasal polyps / deviated septum",
+        "Positional vertigo (BPPV)",
+        "Hoarseness, thyroid/neck mass, sleep snoring"
+      ],
+      "when_to_book": "Book ENT for ear, sinus, vocal cord, or throat conditions—including sudden sensorineural hearing loss (treat within 72 hours!) and spinning vertigo triggered by head movement.",
+      "booking_trap": "Dizziness with slurred speech, double vision, or limb weakness is NOT an ENT ear issue—it is a stroke warning requiring Emergency (急诊科) / Neurology.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#ent",
+      "related_guide_url": "https://sinomedguide.com/specialties/ophthalmology-ent-serious-eye-care-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Beijing Tongren Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/tongren-beijing/"
+        },
+        {
+          "name": "FAH-SYSU",
+          "city": "Guangzhou",
+          "url": "https://sinomedguide.com/hospitals/fah-sysu-guangzhou/"
+        },
+        {
+          "name": "Wuhan Union Hospital",
+          "city": "Wuhan",
+          "url": "https://sinomedguide.com/hospitals/union-wuhan/"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "stomatology-dental",
+      "category": "head-skin",
+      "category_label": "Head, Eyes, Dental & Skin",
+      "english_name": "Stomatology (Dental & Oral-Maxillofacial Surgery)",
+      "chinese_hanzi": "口腔科 / 口腔颌面外科",
+      "pinyin": "Kǒuqiāngkē / Kǒuqiāng Hémiàn Wàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Dental implants / crowns / root canal",
+        "Impacted wisdom teeth / jaw cysts",
+        "TMJ jaw pain / orthognathic jaw surgery",
+        "Oral mucosal lesions"
+      ],
+      "when_to_book": "Book 口腔科 (Stomatology) for general dentistry, implants, and orthodontics; book 口腔颌面外科 for complex jaw surgery, salivary gland tumors, or severe TMJ disorders.",
+      "booking_trap": "For routine cleanings or straightforward implants, reputable private international dental clinics often have faster English scheduling; use Grade-3A hospitals like Shanghai Ninth for complex jaw/nerve-adjacent surgery.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#stomatology-dental",
+      "related_guide_url": "https://sinomedguide.com/specialties/dental-care-implants-china-vbp-vs-private/",
+      "flagship_hospitals": [
+        {
+          "name": "Shanghai Ninth Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/shanghai-ninth-hospital/"
+        },
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "url": "https://sinomedguide.com/hospitals/west-china-chengdu/"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "dermatology-plastic",
+      "category": "head-skin",
+      "category_label": "Head, Eyes, Dental & Skin",
+      "english_name": "Dermatology & Reconstructive Plastic Surgery",
+      "chinese_hanzi": "皮肤科 / 整形外科",
+      "pinyin": "Pífūkē / Zhěngxíng Wàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Eczema / psoriasis / severe acne / hives",
+        "Suspicious mole / skin biopsy (dermoscopy)",
+        "Hair loss (alopecia) / fungal infections",
+        "Scar revision / reconstructive surgery (整形外科)"
+      ],
+      "when_to_book": "Book 皮肤科 (Dermatology) for rashes, biologics for psoriasis/eczema, mole checks, and STIs; book 整形外科 (Plastic Surgery) for reconstructive surgery, keloids, or scar revision.",
+      "booking_trap": "Avoid unverified cosmetic clinics advertised on social media or Baidu—for medical dermatology or reconstructive surgery, stick to Grade-3A public hospitals like Huashan or Shanghai Ninth.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#dermatology-plastic",
+      "related_guide_url": "https://sinomedguide.com/guides/are-chinese-hospitals-safe-avoid-scams-putian-brokers/",
+      "flagship_hospitals": [
+        {
+          "name": "Huashan Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/huashan-shanghai/"
+        },
+        {
+          "name": "Shanghai Ninth Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/shanghai-ninth-hospital/"
+        },
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "pediatrics",
+      "category": "general-family",
+      "category_label": "Whole-Body, Women & Children",
+      "english_name": "Pediatrics & Pediatric Surgery",
+      "chinese_hanzi": "儿科 / 小儿外科",
+      "pinyin": "Érkē / Xiǎo’ér Wàikē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Childhood rare diseases / congenital heart",
+        "Pediatric oncology / hematology / epilepsy",
+        "Child growth, asthma, or recurring infections",
+        "Pediatric orthopedics or urology"
+      ],
+      "when_to_book": "Book dedicated children’s hospitals (like Beijing Children’s, Fudan Children’s, or SCMC) for any serious pediatric condition—they have full sub-specialties just like adult hospitals.",
+      "booking_trap": "Age cutoff varies by hospital: most general-hospital pediatric clinics see children up to age 14, while dedicated children’s hospitals typically cover up to age 18.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#pediatrics",
+      "related_guide_url": "https://sinomedguide.com/specialties/pediatrics-childrens-hospitals-china/",
+      "flagship_hospitals": [
+        {
+          "name": "Beijing Children’s Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/beijing-childrens-hospital/"
+        },
+        {
+          "name": "Fudan Children’s Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/fudan-childrens-shanghai/"
+        },
+        {
+          "name": "Shanghai Children’s Medical Ctr",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/scmc-shanghai/"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "gynecology-obstetrics",
+      "category": "general-family",
+      "category_label": "Whole-Body, Women & Children",
+      "english_name": "Gynecology & Obstetrics (OB/GYN)",
+      "chinese_hanzi": "妇科 / 产科",
+      "pinyin": "Fùkē / Chǎnkē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Uterine fibroids / ovarian cysts / endometriosis",
+        "Abnormal bleeding / HPV / cervical screening",
+        "Prenatal care & hospital delivery (产科)",
+        "Gynecologic oncology"
+      ],
+      "when_to_book": "Book 妇科 (Gynecology) for non-pregnancy conditions (fibroids, cysts, pelvic pain, abnormal Pap/HPV); book 产科 (Obstetrics) once pregnancy is confirmed for prenatal care and delivery.",
+      "booking_trap": "Chinese hospitals separate Gynecology (妇科) and Obstetrics (产科) strictly. Also note that mainland Chinese law prohibits unmarried women from accessing egg freezing or IVF at public/private hospitals.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#gynecology-obstetrics",
+      "related_guide_url": "https://sinomedguide.com/specialties/maternity-childbirth-newborn-visa-china/",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Peking Univ. Third Hospital",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pku-third-beijing/"
+        },
+        {
+          "name": "Wuhan Tongji Hospital",
+          "city": "Wuhan",
+          "url": "https://sinomedguide.com/hospitals/tongji-wuhan/"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "endocrinology-rheumatology",
+      "category": "general-family",
+      "category_label": "Whole-Body, Women & Children",
+      "english_name": "Endocrinology, Rheumatology & Allergy",
+      "chinese_hanzi": "内分泌科 / 风湿免疫科 / 变态反应科",
+      "pinyin": "Nèifēnmìkē / Fēngshī Miǎnyìkē / Biàntài Fǎnyìngkē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Thyroid hormone imbalance / diabetes / PCOS (内分泌科)",
+        "Lupus / rheumatoid arthritis / Sjögren’s / vasculitis (风湿免疫科)",
+        "Unexplained prolonged fever / autoimmune panels",
+        "Severe food, drug, or seasonal allergies (变态反应科)"
+      ],
+      "when_to_book": "Book 内分泌科 for hormones/thyroid/diabetes; 风湿免疫科 for autoimmune & connective-tissue diseases; 变态反应科 (Allergy) for IgE testing and desensitization.",
+      "booking_trap": "Autoimmune conditions often mimic joint pain or skin rashes—if standard orthopedics or dermatology hasn’t solved multi-system symptoms, 风湿免疫科 (especially at PUMCH) is the national referral hub.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#endocrinology-rheumatology",
+      "related_guide_url": "https://sinomedguide.com/guides/originator-drugs-biologics-mental-health-chronic-care-china/",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "Ruijin Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/ruijin-shanghai/"
+        },
+        {
+          "name": "Renji Hospital",
+          "city": "Shanghai",
+          "url": "https://sinomedguide.com/hospitals/renji-shanghai/"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "psychiatry-mental-health",
+      "category": "general-family",
+      "category_label": "Whole-Body, Women & Children",
+      "english_name": "Psychiatry & Clinical Psychology",
+      "chinese_hanzi": "精神科 / 心理医学科",
+      "pinyin": "Jīngshénkē / Xīnlǐ Yīxuékē",
+      "alt_chinese": "",
+      "common_symptoms": [
+        "Depression / anxiety / panic disorder",
+        "Chronic insomnia / sleep disorders",
+        "Bipolar disorder / medication management",
+        "Adult or child ADHD evaluation (non-amphetamine)"
+      ],
+      "when_to_book": "Book 心理医学科 (Psychosomatic / Clinical Psychology) at general Grade-3A hospitals for anxiety, depression, and sleep disorders; specialized psychiatric hospitals handle complex inpatient mental health care.",
+      "booking_trap": "CRITICAL CUSTOMS WARNING: Adderall and amphetamine-based ADHD stimulants are strictly illegal in China (even with a foreign prescription). Methylphenidate (Concerta) is tightly regulated—read our medication customs guide before flying.",
+      "canonical_url": "https://sinomedguide.com/guides/symptom-to-chinese-hospital-department-decoder/#psychiatry-mental-health",
+      "related_guide_url": "https://sinomedguide.com/guides/china-meds-customs-adderall-jd-health-english-reports-dicom/",
+      "flagship_hospitals": [
+        {
+          "name": "PUMCH",
+          "city": "Beijing",
+          "url": "https://sinomedguide.com/hospitals/pumch-beijing/"
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "url": "https://sinomedguide.com/hospitals/west-china-chengdu/"
+        },
+        {
+          "name": "HKU-Shenzhen Hospital",
+          "city": "Shenzhen",
+          "url": "https://sinomedguide.com/hospitals/hku-szh-shenzhen/"
+        }
+      ]
+    }
+  ]
+}
